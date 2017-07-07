@@ -2,6 +2,7 @@ QQ交流群：611902811，有兴趣的可以交流  [博客地址](http://blog.c
  
 # 最新代码[master](https://github.com/DyncKathline/LiveGiftLayout/tree/master)
 1.新增自定义礼物动画，实现ICustormAnim接口，并giftControl.setCustormAnim(new CustormAnim());//这里可以自定义礼物动画  
+2.新增礼物可以从某个数开始连击
 # [v1.2](https://github.com/DyncKathline/LiveGiftLayout/tree/v1.2)   
 1.优化了创建大量礼物时，内出增长特别大的问题  
 2.给礼物头像提供了设置网络图片  
