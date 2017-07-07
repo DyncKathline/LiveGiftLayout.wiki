@@ -1,5 +1,5 @@
 QQ交流群：611902811，有兴趣的可以交流  [博客地址](http://blog.csdn.net/DyncKathline/article/details/55682053)  
-[TOC]  
+ 
 # 最新代码[master](https://github.com/DyncKathline/LiveGiftLayout/tree/master)
 1.新增自定义礼物动画，实现ICustormAnim接口，并giftControl.setCustormAnim(new CustormAnim());//这里可以自定义礼物动画
 # [v1.2](https://github.com/DyncKathline/LiveGiftLayout/tree/v1.2)   
